@@ -125,7 +125,7 @@ for model in [rnn_model, lstm_model]:
 print("Training RNN...")
 rnn_model.fit(
     X_train, y_train,
-    epochs=30,
+    epochs=10,
     batch_size=16,
     verbose=1
 )
